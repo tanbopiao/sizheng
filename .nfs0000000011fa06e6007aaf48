@@ -1,9 +1,0 @@
-[project]
-name = "sizheng"
-version = "0.1.0"
-description = "司证（实证为凭，无证不立）"
-requires-python = ">=3.9"
-
-[build-system]
-requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
